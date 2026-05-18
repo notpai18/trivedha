@@ -1,0 +1,61 @@
+:root {
+  /* Colors */
+  --color-carbon: #0d0e13;
+  --color-paper-white: #ffffff;
+  --color-plaster: #e4e0db;
+  --color-sandstone: #e0ccbb;
+  --color-parchment: #e6d7ca;
+  --color-ink-black: #070707;
+  --color-slate: #6e6e71;
+  --color-stone-gray: #9e9fa1;
+
+  /* Typography — Font Families */
+  --font-lausanne-400: 'Lausanne-400', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-lausanne: 'Lausanne', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-times: 'Times', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Typography — Scale */
+  --text-body: 14px;
+  --leading-body: 1.88;
+  --tracking-body: 0.084px;
+  --text-body-lg: 16px;
+  --leading-body-lg: 1.5;
+  --tracking-body-lg: -0.56px;
+  --text-subheading: 24px;
+  --leading-subheading: 1.33;
+  --tracking-subheading: -0.84px;
+  --text-display-lg: 144px;
+  --leading-display-lg: 0.9;
+  --tracking-display-lg: -6.624px;
+  --text-display: 250px;
+  --leading-display: 0.73;
+  --tracking-display: -11.5px;
+
+  /* Typography — Weights */
+  --font-weight-regular: 400;
+
+  /* Spacing */
+  --spacing-13: 13px;
+  --spacing-15: 15px;
+  --spacing-22: 22px;
+  --spacing-30: 30px;
+  --spacing-32: 32px;
+  --spacing-50: 50px;
+  --spacing-60: 60px;
+  --spacing-67: 67px;
+  --spacing-120: 120px;
+  --spacing-200: 200px;
+  --spacing-206: 206px;
+
+  /* Layout */
+  --page-max-width: 1200px;
+  --section-gap: 60px;
+  --card-padding: 15px;
+  --element-gap: 13px;
+
+  /* Surfaces */
+  --surface-paper-white: #ffffff;
+  --surface-plaster: #e4e0db;
+  --surface-sandstone-footer: #e0ccbb;
+  --surface-ink-black-surface: #070707;
+}

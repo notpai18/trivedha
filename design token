@@ -1,0 +1,270 @@
+{
+  "color": {
+    "carbon": {
+      "$value": "#0d0e13",
+      "$type": "color",
+      "$description": "Carbon — Primary text, dark backgrounds for contrast, borders, subtle icons"
+    },
+    "paper-white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Paper White — Page backgrounds, navigational elements, reversed text in dark sections, borders"
+    },
+    "plaster": {
+      "$value": "#e4e0db",
+      "$type": "color",
+      "$description": "Plaster — Subtle background surfaces, subdued text, borders for architectural elements"
+    },
+    "sandstone": {
+      "$value": "#e0ccbb",
+      "$type": "color",
+      "$description": "Sandstone — Decorative borders, accents in footers and lists, subtle background fills"
+    },
+    "parchment": {
+      "$value": "#e6d7ca",
+      "$type": "color",
+      "$description": "Parchment — Text for body content and links, outlines for interactive elements"
+    },
+    "ink-black": {
+      "$value": "#070707",
+      "$type": "color",
+      "$description": "Ink Black — Footer background"
+    },
+    "slate": {
+      "$value": "#6e6e71",
+      "$type": "color",
+      "$description": "Slate — Muted body text, borders"
+    },
+    "stone-gray": {
+      "$value": "#9e9fa1",
+      "$type": "color",
+      "$description": "Stone Gray — Subtle background fills for secondary elements"
+    }
+  },
+  "font": {
+    "lausanne-400": {
+      "$value": "Lausanne-400",
+      "$type": "fontFamily",
+      "$description": "Lausanne-400 — detected in extracted data but not described by AI"
+    },
+    "lausanne": {
+      "$value": "Lausanne",
+      "$type": "fontFamily",
+      "$description": "Dominant branding and large display headlines use Lausanne-400 at massive sizes, characterized by tight negative letter-spacing for impact and a contemporary feel."
+    },
+    "times": {
+      "$value": "Times",
+      "$type": "fontFamily",
+      "$description": "Used sparingly for traditional elements and general body text, providing a classic counterpoint to the modern display font. Often found in detailed content sections and navigation."
+    }
+  },
+  "typography": {
+    "sm": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      },
+      "$type": "typography",
+      "$description": "Typography step sm at 14px"
+    },
+    "sm-2": {
+      "$value": {
+        "fontFamily": "Lausanne-400",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": 2.64
+      },
+      "$type": "typography",
+      "$description": "Typography step sm-2 at 14px"
+    },
+    "base": {
+      "$value": {
+        "fontFamily": "Times",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.2
+      },
+      "$type": "typography",
+      "$description": "Typography step base at 16px"
+    },
+    "base-2": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1
+      },
+      "$type": "typography",
+      "$description": "Typography step base-2 at 16px"
+    },
+    "base-3": {
+      "$value": {
+        "fontFamily": "Times",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 2
+      },
+      "$type": "typography",
+      "$description": "Typography step base-3 at 16px"
+    },
+    "base-4": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      },
+      "$type": "typography",
+      "$description": "Typography step base-4 at 16px"
+    },
+    "base-5": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.88
+      },
+      "$type": "typography",
+      "$description": "Typography step base-5 at 16px"
+    },
+    "2xl": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "24px",
+        "fontWeight": 400,
+        "lineHeight": 1.33
+      },
+      "$type": "typography",
+      "$description": "Typography step 2xl at 24px"
+    },
+    "5xl": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "144px",
+        "fontWeight": 400,
+        "lineHeight": 1
+      },
+      "$type": "typography",
+      "$description": "Typography step 5xl at 144px"
+    },
+    "5xl-2": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "144px",
+        "fontWeight": 400,
+        "lineHeight": 0.76
+      },
+      "$type": "typography",
+      "$description": "Typography step 5xl-2 at 144px"
+    },
+    "5xl-3": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "250px",
+        "fontWeight": 400,
+        "lineHeight": 0.9
+      },
+      "$type": "typography",
+      "$description": "Typography step 5xl-3 at 250px"
+    },
+    "5xl-4": {
+      "$value": {
+        "fontFamily": "Lausanne-300",
+        "fontSize": "250px",
+        "fontWeight": 400,
+        "lineHeight": 0.73
+      },
+      "$type": "typography",
+      "$description": "Typography step 5xl-4 at 250px"
+    }
+  },
+  "spacing": {
+    "13": {
+      "$value": "13px",
+      "$type": "dimension",
+      "$description": "Spacing 13px"
+    },
+    "15": {
+      "$value": "15px",
+      "$type": "dimension",
+      "$description": "Spacing 15px"
+    },
+    "22": {
+      "$value": "22px",
+      "$type": "dimension",
+      "$description": "Spacing 22px"
+    },
+    "30": {
+      "$value": "30px",
+      "$type": "dimension",
+      "$description": "Spacing 30px"
+    },
+    "32": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "Spacing 32px"
+    },
+    "50": {
+      "$value": "50px",
+      "$type": "dimension",
+      "$description": "Spacing 50px"
+    },
+    "60": {
+      "$value": "60px",
+      "$type": "dimension",
+      "$description": "Spacing 60px"
+    },
+    "67": {
+      "$value": "67px",
+      "$type": "dimension",
+      "$description": "Spacing 67px"
+    },
+    "120": {
+      "$value": "120px",
+      "$type": "dimension",
+      "$description": "Spacing 120px"
+    },
+    "200": {
+      "$value": "200px",
+      "$type": "dimension",
+      "$description": "Spacing 200px"
+    },
+    "206": {
+      "$value": "206px",
+      "$type": "dimension",
+      "$description": "Spacing 206px"
+    }
+  },
+  "surface": {
+    "paper-white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Surface level 1: Primary page background, base layer."
+    },
+    "plaster": {
+      "$value": "#e4e0db",
+      "$type": "color",
+      "$description": "Surface level 2: Secondary background, often for slightly recessed content blocks."
+    },
+    "sandstone-footer": {
+      "$value": "#e0ccbb",
+      "$type": "color",
+      "$description": "Surface level 3: Distinct background for the footer, providing a grounded contrast."
+    },
+    "ink-black-surface": {
+      "$value": "#070707",
+      "$type": "color",
+      "$description": "Surface level 4: Darkest background surface, providing ultimate contrast for footer text."
+    }
+  },
+  "$extensions": {
+    "com.refero.extraction": {
+      "url": "https://www.exoape.com",
+      "siteName": "Exo Ape",
+      "extractedAt": "2026-04-30T01:52:07.084Z",
+      "variant": "extended"
+    }
+  }
+}
